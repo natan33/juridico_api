@@ -191,3 +191,18 @@ Exemplo Body:
   "number": "0001234-56.2026.8.26.0100"
 }
 
+---
+
+## ⚙️ Variáveis de ambiente
+
+Copie `.env.example` para `.env` e preencha os valores localmente. Nunca versione o `.env` nem segredos reais.
+
+| Variável | Descrição |
+| --- | --- |
+| `DATABASE_URL` | URI do banco de dados (ex.: `sqlite:///juridico.db`) |
+| `JWT_SECRET` | Segredo usado para assinar os tokens JWT (gere um valor longo e aleatório) |
+| `FLASK_APP` | Entrada da aplicação Flask |
+| `FLASK_ENV` | Ambiente (`development` ou `production`) |
+| `FLASK_DEBUG` | `1` ativa o debug local; qualquer outro valor mantém desligado |
+
+A aplicação falha ao iniciar se uma variável obrigatória estiver ausente — isso é intencional, para nenhum segredo padrão ser usado.

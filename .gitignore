@@ -1,0 +1,22 @@
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Banco local e instância
+*.db
+instance/
+src/instance/
+
+# Ferramentas
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
